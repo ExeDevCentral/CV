@@ -3,7 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV - Exequiel Echevarria | Full Stack Engineer &amp; Software Architect</title>
+    <title>Exequiel Echevarría — Full-Stack Solutions Engineer &amp; Software Architect | CV</title>
+    <meta name="description" content="Curriculum Vitae oficial de Exequiel Echevarría, Software &amp; Web Architect y Full-Stack Solutions Engineer en Rosario, Argentina. React 19, Next.js, TypeScript, Java 21, Spring Boot 3, PostgreSQL, Python y C++. Fundador de ExePaginasWeb (2025).">
+    <meta name="author" content="Exequiel Echevarría">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1e3a8a">
+    <link rel="canonical" href="https://cv-xi-swart.vercel.app/">
+    <link rel="icon" type="image/png" href="profile.png">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://cv-xi-swart.vercel.app/">
+    <meta property="og:site_name" content="Exequiel Echevarría — CV">
+    <meta property="og:title" content="Exequiel Echevarría — Full-Stack Solutions Engineer &amp; Software Architect">
+    <meta property="og:description" content="Software &amp; Web Architect especializado en React 19, Next.js, TypeScript, Java 21 (Spring Boot 3), PostgreSQL, Python y C++. CV interactivo bilingüe (ES/EN) con exportación PDF.">
+    <meta property="og:image" content="https://cv-xi-swart.vercel.app/profile.png">
+    <meta property="og:image:alt" content="Retrato profesional de Exequiel Echevarría, Software &amp; Web Architect">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Exequiel Echevarría — Full-Stack Solutions Engineer &amp; Software Architect">
+    <meta name="twitter:description" content="Software &amp; Web Architect en Rosario, Argentina. React 19, Next.js, TypeScript, Java 21, Spring Boot 3, PostgreSQL, Python y C++.">
+    <meta name="twitter:image" content="https://cv-xi-swart.vercel.app/profile.png">
+
+    <!-- Structured Data (JSON-LD: ProfilePage + Person) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfilePage",
+          "@id": "https://cv-xi-swart.vercel.app/#profile-page",
+          "url": "https://cv-xi-swart.vercel.app/",
+          "name": "Exequiel Echevarría — Curriculum Vitae",
+          "inLanguage": ["es", "en"],
+          "mainEntity": {
+            "@id": "https://cv-xi-swart.vercel.app/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://cv-xi-swart.vercel.app/#person",
+          "name": "Exequiel Echevarría",
+          "alternateName": "Exequiel Echevarria",
+          "jobTitle": "Full-Stack Solutions Engineer & Software Architect",
+          "description": "Software & Web Architect con formación técnica industrial especializado en React 19, Next.js, TypeScript, Java 21 (Spring Boot 3), PostgreSQL, Python y C++.",
+          "url": "https://cv-xi-swart.vercel.app/",
+          "image": "https://cv-xi-swart.vercel.app/profile.png",
+          "email": "mailto:exemetal@hotmail.com",
+          "telephone": "+54-341-6874786",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Rosario",
+            "addressRegion": "Santa Fe",
+            "addressCountry": "AR"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "ExePaginasWeb",
+            "foundingDate": "2025"
+          },
+          "sameAs": [
+            "https://github.com/ExeDevCentral",
+            "https://www.linkedin.com/in/exequiel-echevarria/"
+          ],
+          "knowsLanguage": ["es", "en"],
+          "knowsAbout": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Java 21",
+            "Spring Boot 3",
+            "PostgreSQL",
+            "Python",
+            "C++",
+            "Software Architecture",
+            "Cisco Networking"
+          ]
+        }
+      ]
+    }
+    </script>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -830,6 +912,246 @@
             }
         }
 
+        /* Accessibility: Skip-to-Content Link & Focus-Visible */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 16px;
+            z-index: 1000;
+            background: #0f172a;
+            color: #ffffff;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+            border: 2px solid #38bdf8;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+            transition: top 0.15s ease;
+        }
+
+        .skip-link:focus-visible {
+            top: 14px;
+            outline: none;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        [tabindex]:focus-visible {
+            outline: 2px solid #38bdf8;
+            outline-offset: 2px;
+        }
+
+        .cv-container a:focus-visible,
+        .cv-container button:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 2px;
+        }
+
+        .cv-header a:focus-visible,
+        .cv-header button:focus-visible {
+            outline: 2px solid #ffffff;
+            outline-offset: 2px;
+        }
+
+        /* Editorial Tabular Numerals & Swiss Rhythm */
+        .item-period,
+        .score-badge,
+        .contact-item,
+        .focus-count {
+            font-variant-numeric: tabular-nums;
+        }
+
+        .kbd-hint {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: 700;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            padding: 1px 5px;
+            border-radius: 4px;
+            background: rgba(255, 255, 255, 0.14);
+            color: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            line-height: 1.2;
+        }
+
+        .toolbar a.btn {
+            text-decoration: none;
+        }
+
+        .accent-dot {
+            padding: 0;
+            appearance: none;
+        }
+
+        /* Interactive Architecture Domain Focus Filter (Swiss Editorial Bar) */
+        .focus-filter-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 10px 14px;
+            margin-bottom: 20px;
+            background: var(--sidebar-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+        }
+
+        .focus-filter-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            color: var(--text-light);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .focus-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .focus-pill {
+            appearance: none;
+            background: var(--bg-card);
+            color: var(--text-muted);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 4px 10px;
+            font-size: 11.5px;
+            font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .focus-pill:hover {
+            border-color: var(--primary);
+            color: var(--text-main);
+        }
+
+        .focus-pill.active,
+        .focus-pill[aria-pressed="true"] {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+
+        .timeline-item,
+        .skill-group {
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        .cv-container[data-focus-filter] .timeline-item.is-dimmed,
+        .cv-container[data-focus-filter] .skill-group.is-dimmed {
+            opacity: 0.34;
+        }
+
+        .cv-container[data-focus-filter] .timeline-item.is-matched {
+            opacity: 1;
+        }
+
+        /* Semantic Editorial Footer */
+        .cv-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 14px 36px;
+            background: var(--sidebar-bg);
+            border-top: 1px solid var(--border-color);
+            font-size: 11.5px;
+            color: var(--text-light);
+        }
+
+        .cv-footer-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .cv-footer-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .cv-footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .cv-footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Accessible Toast Feedback */
+        .recruiter-toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 200;
+            background: #0f172a;
+            color: #f8fafc;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-left: 3px solid var(--primary);
+            padding: 10px 16px;
+            border-radius: 10px;
+            font-size: 12.5px;
+            font-weight: 600;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+            opacity: 0;
+            transform: translateY(8px);
+            pointer-events: none;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        .recruiter-toast.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 768px) {
+            .kbd-hint {
+                display: none;
+            }
+            .cv-footer {
+                padding: 14px 18px;
+            }
+            .recruiter-toast {
+                bottom: 84px;
+                right: 12px;
+                left: 12px;
+                text-align: center;
+            }
+        }
+
+        /* Reduced Motion Preference (WCAG 2.2 AA) */
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
         /* PRINT STYLESHEET OPTIMIZATION (Ultra-clean PDF export) */
         @media print {
             @page {
@@ -837,15 +1159,43 @@
                 margin: 6mm 8mm;
             }
 
+            :root,
+            [data-theme="dark"] {
+                --bg-card: #ffffff !important;
+                --text-main: #0f172a !important;
+                --text-muted: #334155 !important;
+                --text-light: #475569 !important;
+                --border-color: #cbd5e1 !important;
+                --sidebar-bg: #f8fafc !important;
+                --chip-bg: #f1f5f9 !important;
+                --chip-text: #0f172a !important;
+            }
+
             body {
                 background: #ffffff !important;
-                color: #1e293b !important;
+                color: #0f172a !important;
                 padding: 0 !important;
                 font-size: 10.5pt;
             }
 
-            .toolbar {
+            .toolbar,
+            .mobile-quick-nav,
+            .skip-link,
+            .recruiter-toast,
+            .focus-filter-bar,
+            .kbd-hint,
+            .cv-footer-actions {
                 display: none !important;
+            }
+
+            body.compact-mode .secondary-detail,
+            body.compact-mode .item-bullets li:nth-child(n+3) {
+                display: list-item !important;
+            }
+
+            .cv-container[data-focus-filter] .timeline-item.is-dimmed,
+            .cv-container[data-focus-filter] .skill-group.is-dimmed {
+                opacity: 1 !important;
             }
 
             .cv-container {
@@ -908,6 +1258,14 @@
                 color: #1e40af !important;
             }
 
+            .cv-footer {
+                padding: 8px 22px !important;
+                background: #ffffff !important;
+                border-top: 1px solid #cbd5e1 !important;
+                color: #475569 !important;
+                font-size: 9pt !important;
+            }
+
             a {
                 text-decoration: none !important;
                 color: inherit !important;
@@ -916,53 +1274,70 @@
     </style>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">
+        <span class="lang-es">Saltar al contenido principal</span>
+        <span class="lang-en">Skip to main content</span>
+    </a>
 
-    <!-- Floating Interactive Toolbar -->
-    <div class="toolbar">
+    <!-- Floating Interactive Recruiter Toolbar -->
+    <div class="toolbar" role="toolbar" aria-label="Herramientas del CV / CV Controls">
         <div class="toolbar-group">
-            <button type="button" class="btn btn-primary" onclick="window.print()">
-                <i class="fa-solid fa-print"></i> 
+            <button type="button" class="btn btn-primary" onclick="window.print()" aria-label="Imprimir o guardar CV como PDF (Atajo: P)">
+                <i class="fa-solid fa-print" aria-hidden="true"></i> 
                 <span class="lang-es">Imprimir / PDF</span>
                 <span class="lang-en">Print / PDF</span>
+                <span class="kbd-hint" aria-hidden="true">P</span>
             </button>
-            <button type="button" class="btn btn-secondary" id="themeToggleBtn" onclick="toggleTheme()">
-                <i class="fa-solid fa-moon" id="themeIcon"></i> 
+            <a href="Exequiel_Echevarria_CV_ES.pdf" download class="btn btn-secondary" id="pdfDownloadLink" aria-label="Descargar CV en PDF">
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                <span class="lang-es">PDF</span>
+                <span class="lang-en">PDF</span>
+            </a>
+            <button type="button" class="btn btn-secondary" id="copyEmailBtn" onclick="copyEmail()" aria-label="Copiar email exemetal@hotmail.com (Atajo: C)">
+                <i class="fa-regular fa-copy" id="copyEmailIcon" aria-hidden="true"></i>
+                <span class="lang-es">Email</span>
+                <span class="lang-en">Email</span>
+                <span class="kbd-hint" aria-hidden="true">C</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="themeToggleBtn" onclick="toggleTheme()" aria-pressed="false" aria-label="Cambiar modo oscuro o claro (Atajo: D)">
+                <i class="fa-solid fa-moon" id="themeIcon" aria-hidden="true"></i> 
                 <span id="themeText">
-                    <span class="lang-es">Modo Oscuro</span>
-                    <span class="lang-en">Dark Mode</span>
+                    <span class="lang-es">Oscuro</span>
+                    <span class="lang-en">Dark</span>
                 </span>
+                <span class="kbd-hint" aria-hidden="true">D</span>
             </button>
-            <button type="button" class="btn btn-secondary" id="compactToggleBtn" onclick="toggleCompactMode()" title="Alternar versión resumida para celular/tablet">
-                <i class="fa-solid fa-compress" id="compactIcon"></i> 
+            <button type="button" class="btn btn-secondary" id="compactToggleBtn" onclick="toggleCompactMode()" aria-pressed="false" title="Alternar versión resumida para lectura rápida">
+                <i class="fa-solid fa-compress" id="compactIcon" aria-hidden="true"></i> 
                 <span id="compactText">
-                    <span class="lang-es">Modo Corto</span>
+                    <span class="lang-es">Corto</span>
                     <span class="lang-en">Compact</span>
                 </span>
             </button>
         </div>
 
-        <div class="toolbar-group">
-            <span style="font-size: 12px; opacity: 0.8; margin-right: 4px;">Language / Idioma:</span>
-            <button type="button" class="lang-btn active" id="btn-es" onclick="setLanguage('es')">ES</button>
-            <button type="button" class="lang-btn" id="btn-en" onclick="setLanguage('en')">EN</button>
+        <div class="toolbar-group" role="group" aria-label="Idioma / Language">
+            <span style="font-size: 12px; opacity: 0.8; margin-right: 2px;" aria-hidden="true">Lang:</span>
+            <button type="button" class="lang-btn active" id="btn-es" onclick="setLanguage('es')" aria-pressed="true" aria-label="Cambiar idioma a Español (Atajo: L)">ES</button>
+            <button type="button" class="lang-btn" id="btn-en" onclick="setLanguage('en')" aria-pressed="false" aria-label="Switch language to English (Shortcut: L)">EN</button>
         </div>
 
-        <div class="toolbar-group">
-            <span style="font-size: 12px; opacity: 0.8; margin-right: 4px;">Accent:</span>
-            <div class="accent-dot accent-blue active" onclick="setAccent('blue')" title="Azul / Blue"></div>
-            <div class="accent-dot accent-emerald" onclick="setAccent('emerald')" title="Esmeralda / Emerald"></div>
-            <div class="accent-dot accent-purple" onclick="setAccent('purple')" title="Púrpura / Purple"></div>
-            <div class="accent-dot accent-cyan" onclick="setAccent('cyan')" title="Cian / Cyan"></div>
+        <div class="toolbar-group" role="group" aria-label="Color de acento / Accent color">
+            <span style="font-size: 12px; opacity: 0.8; margin-right: 4px;" aria-hidden="true">Accent:</span>
+            <button type="button" class="accent-dot accent-blue active" onclick="setAccent('blue')" title="Azul / Blue" aria-label="Acento azul / Blue accent" aria-pressed="true"></button>
+            <button type="button" class="accent-dot accent-emerald" onclick="setAccent('emerald')" title="Esmeralda / Emerald" aria-label="Acento esmeralda / Emerald accent" aria-pressed="false"></button>
+            <button type="button" class="accent-dot accent-purple" onclick="setAccent('purple')" title="Púrpura / Purple" aria-label="Acento púrpura / Purple accent" aria-pressed="false"></button>
+            <button type="button" class="accent-dot accent-cyan" onclick="setAccent('cyan')" title="Cian / Cyan" aria-label="Acento cian / Cyan accent" aria-pressed="false"></button>
         </div>
     </div>
 
     <!-- Curriculum Vitae Document -->
-    <div class="cv-container">
+    <div class="cv-container" id="cvContainer">
         
         <!-- Header -->
         <header class="cv-header">
             <div class="header-flex">
-                <img src="profile.png" alt="Exequiel Echevarria" class="profile-avatar" width="115" height="115" loading="lazy" decoding="async">
+                <img src="profile.png" alt="Exequiel Echevarría" class="profile-avatar" width="115" height="115" loading="eager" fetchpriority="high" decoding="async">
                 <div class="header-content">
                     <span class="header-title-badge">
                         <span class="lang-es">SOLUCIONES DE SOFTWARE &amp; ARQUITECTURA</span>
@@ -976,19 +1351,19 @@
                     
                     <div class="contact-grid" id="contacto">
                         <span class="contact-item">
-                            <i class="fa-solid fa-location-dot"></i> Rosario, Santa Fe, Argentina
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Rosario, Santa Fe, Argentina
                         </span>
-                        <a href="tel:+543416874786" class="contact-item">
-                            <i class="fa-solid fa-phone"></i> +54 341 6874786
+                        <a href="tel:+543416874786" class="contact-item" aria-label="Teléfono +54 341 6874786">
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i> +54 341 6874786
                         </a>
-                        <a href="mailto:exemetal@hotmail.com" class="contact-item">
-                            <i class="fa-solid fa-envelope"></i> exemetal@hotmail.com
+                        <a href="mailto:exemetal@hotmail.com" class="contact-item" aria-label="Correo electrónico exemetal@hotmail.com">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i> exemetal@hotmail.com
                         </a>
-                        <a href="https://github.com/ExeDevCentral" target="_blank" class="contact-item">
-                            <i class="fa-brands fa-github"></i> github.com/ExeDevCentral
+                        <a href="https://github.com/ExeDevCentral" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="Perfil de GitHub ExeDevCentral">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> github.com/ExeDevCentral
                         </a>
-                        <a href="https://www.linkedin.com/in/exequiel-echevarria/" target="_blank" class="contact-item">
-                            <i class="fa-brands fa-linkedin"></i> linkedin.com/in/exequiel-echevarria
+                        <a href="https://www.linkedin.com/in/exequiel-echevarria/" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="Perfil de LinkedIn Exequiel Echevarría">
+                            <i class="fa-brands fa-linkedin" aria-hidden="true"></i> linkedin.com/in/exequiel-echevarria
                         </a>
                     </div>
                 </div>
@@ -999,18 +1374,18 @@
         <div class="cv-body">
             
             <!-- Sidebar: Skills, Education, Languages -->
-            <aside class="sidebar">
+            <aside class="sidebar" aria-label="Habilidades, idiomas y educación / Skills, languages and education">
                 
                 <!-- Technical Stack Section -->
-                <div class="section" id="habilidades">
+                <section class="section" id="habilidades">
                     <h2 class="section-title">
-                        <i class="fa-solid fa-code"></i> 
+                        <i class="fa-solid fa-code" aria-hidden="true"></i> 
                         <span class="lang-es">Stack Técnico</span>
                         <span class="lang-en">Technical Stack</span>
                     </h2>
 
                     <!-- Frontend -->
-                    <div class="skill-group">
+                    <div class="skill-group" data-domains="frontend">
                         <div class="skill-group-title">Frontend &amp; UI/UX</div>
                         <div class="chip-container">
                             <span class="chip highlight">React</span>
@@ -1025,12 +1400,15 @@
                     </div>
 
                     <!-- Backend -->
-                    <div class="skill-group">
+                    <div class="skill-group" data-domains="backend systems">
                         <div class="skill-group-title">Backend &amp; Data Engineering</div>
                         <div class="chip-container">
+                            <span class="chip highlight">Java 21</span>
+                            <span class="chip highlight">Spring Boot 3</span>
                             <span class="chip highlight">Python</span>
                             <span class="chip highlight">C++</span>
                             <span class="chip highlight">SQL Architecture</span>
+                            <span class="chip">Spring Security / JPA</span>
                             <span class="chip">PostgreSQL</span>
                             <span class="chip">MySQL</span>
                             <span class="chip">SQL Server</span>
@@ -1040,7 +1418,7 @@
                     </div>
 
                     <!-- Infrastructure -->
-                    <div class="skill-group">
+                    <div class="skill-group" data-domains="backend systems">
                         <div class="skill-group-title">Infra, Cloud &amp; Networking</div>
                         <div class="chip-container">
                             <span class="chip highlight">Cisco Networking</span>
@@ -1051,12 +1429,12 @@
                             <span class="chip">Resend / Gateways</span>
                         </div>
                     </div>
-                </div>
+                </section>
 
                 <!-- Languages Section -->
-                <div class="section">
+                <section class="section">
                     <h2 class="section-title">
-                        <i class="fa-solid fa-language"></i> 
+                        <i class="fa-solid fa-language" aria-hidden="true"></i> 
                         <span class="lang-es">Idiomas</span>
                         <span class="lang-en">Languages</span>
                     </h2>
@@ -1074,12 +1452,12 @@
                             <span class="lang-en">Intermediate (B1)</span>
                         </span>
                     </div>
-                </div>
+                </section>
 
                 <!-- Soft Skills & Leadership Section -->
-                <div class="section">
+                <section class="section">
                     <h2 class="section-title">
-                        <i class="fa-solid fa-brain"></i> 
+                        <i class="fa-solid fa-brain" aria-hidden="true"></i> 
                         <span class="lang-es">Competencias Clave</span>
                         <span class="lang-en">Core Competencies</span>
                     </h2>
@@ -1113,12 +1491,12 @@
                             <span class="lang-en">Problem Solving</span>
                         </span>
                     </div>
-                </div>
+                </section>
 
                 <!-- Educación y Certificaciones -->
-                <div class="section">
+                <section class="section">
                     <h2 class="section-title">
-                        <i class="fa-solid fa-graduation-cap"></i> 
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> 
                         <span class="lang-es">Educación &amp; Certs</span>
                         <span class="lang-en">Education &amp; Certs</span>
                     </h2>
@@ -1145,12 +1523,12 @@
                             <span class="lang-en">Foundation in Systems, Physics &amp; Process Engineering</span>
                         </div>
                     </div>
-                </div>
+                </section>
 
             </aside>
 
             <!-- Main Content Area -->
-            <main class="main-content">
+            <main class="main-content" id="main-content" tabindex="-1">
                 
                 <!-- Resumen de Impacto Técnico & Propuesta de Valor -->
                 <div class="solutions-manifesto">
@@ -1197,21 +1575,21 @@
                         <div class="manifesto-pill">
                             <strong>
                                 <i class="fa-solid fa-cubes" style="color: var(--primary);"></i>
-                                <span class="lang-es">Arquitectura SaaS de Extremo a Extremo</span>
-                                <span class="lang-en">End-to-End SaaS Architecture</span>
+                                <span class="lang-es">Arquitectura SaaS &amp; Microservicios Full-Stack</span>
+                                <span class="lang-en">Full-Stack SaaS &amp; Microservices Architecture</span>
                             </strong>
-                            <span class="lang-es">Desarrollo de plataformas comerciales con <strong>React 19, Next.js, PostgreSQL y RBAC</strong>, integrando pagos (Mercado Pago/PayPal) y webhooks transaccionales (&lt;1s).</span>
-                            <span class="lang-en">Built commercial web platforms with <strong>React 19, Next.js, PostgreSQL, and RBAC</strong>, payment gateways, and transactional webhooks (&lt;1s).</span>
+                            <span class="lang-es">Desarrollo de plataformas empresariales con <strong>React 19, TypeScript, Java 21 (Spring Boot 3), PostgreSQL y RBAC</strong>, integrando pagos y webhooks transaccionales (&lt;1s).</span>
+                            <span class="lang-en">Built enterprise web platforms with <strong>React 19, TypeScript, Java 21 (Spring Boot 3), PostgreSQL, and RBAC</strong>, payment gateways, and transactional webhooks (&lt;1s).</span>
                         </div>
 
                         <div class="manifesto-pill">
                             <strong>
-                                <i class="fa-brands fa-github" style="color: #8b5cf6;"></i>
+                                <i class="fa-brands fa-github" style="color: #8b5cf6;" aria-hidden="true"></i>
                                 <span class="lang-es">Tracción Verificable &amp; Código Abierto</span>
                                 <span class="lang-en">Verifiable Traction &amp; Open Source</span>
                             </strong>
-                            <span class="lang-es">Ecosistema público con <strong>+30 repositorios auditables</strong> en GitHub (<a href="https://github.com/ExeDevCentral" target="_blank" style="color: inherit; text-decoration: underline;">ExeDevCentral</a>), demostrando adaptación técnica continua y código limpio diario.</span>
-                            <span class="lang-en">Public ecosystem with <strong>30+ auditable repositories</strong> on GitHub (<a href="https://github.com/ExeDevCentral" target="_blank" style="color: inherit; text-decoration: underline;">ExeDevCentral</a>), proving continuous technical agility.</span>
+                            <span class="lang-es">Ecosistema público con <strong>+30 repositorios auditables</strong> en GitHub (<a href="https://github.com/ExeDevCentral" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">ExeDevCentral</a>), demostrando adaptación técnica continua y código limpio diario.</span>
+                            <span class="lang-en">Public ecosystem with <strong>30+ auditable repositories</strong> on GitHub (<a href="https://github.com/ExeDevCentral" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">ExeDevCentral</a>), proving continuous technical agility.</span>
                         </div>
                     </div>
                 </div>
@@ -1219,94 +1597,119 @@
                 <!-- Perfil Profesional / Executive Summary -->
                 <section class="section" id="perfil">
                     <h2 class="section-title">
-                        <i class="fa-solid fa-user-gear"></i> 
+                        <i class="fa-solid fa-user-gear" aria-hidden="true"></i> 
                         <span class="lang-es">Perfil Profesional &amp; Enfoque Estratégico</span>
                         <span class="lang-en">Executive Profile &amp; Strategic Approach</span>
                     </h2>
                     <p class="summary-text lang-es">
-                        Desarrollador Full-Stack &amp; Ingeniero de Soluciones con sólida formación técnica industrial. Me especializo en construir aplicaciones web de alto rendimiento con React 19, Next.js y TypeScript en el frontend, y motores de automatización en Python o C++ en el backend, integrados con bases de datos relacionales robustas (PostgreSQL, MySQL, SQL Server). Cuento con trayectoria liderando equipos operativos multidisciplinarios y diseñando sistemas de trazabilidad en entornos exigentes. Mi diferencial radica en transformar la madurez operativa y el pensamiento crítico en soluciones de software de retorno inmediato, reduciendo costos operativos y automatizando procesos críticos.
+                        Desarrollador Senior Full-Stack &amp; Ingeniero de Soluciones con sólida formación técnica industrial. Me especializo en construir aplicaciones web escalables de alto rendimiento con React 19, Next.js y TypeScript estricto en el frontend, respaldadas por servicios empresariales en Java 21 (Spring Boot 3, Spring Security, JPA/Hibernate) y motores de alto throughput en Python o C++, integrados con bases de datos relacionales robustas (PostgreSQL, MySQL, SQL Server). Cuento con trayectoria liderando equipos multidisciplinarios y diseñando sistemas de trazabilidad e insights en entornos exigentes. Mi diferencial radica en transformar la madurez operativa y el rigor arquitectónico en soluciones de software de retorno inmediato, reduciendo costos y automatizando procesos críticos.
                     </p>
                     <p class="summary-text lang-en">
-                        Full-Stack Solutions Engineer &amp; Software Architect with a strong industrial technical foundation. I specialize in building high-impact web applications with React 19, Next.js, and TypeScript on the frontend, and automation engines in Python or C++ on the backend, integrated with robust relational databases (PostgreSQL, MySQL, SQL Server). Proven experience leading cross-functional operational teams and designing traceability systems under demanding conditions. My key differentiator is transforming operational maturity and critical thinking into software solutions with immediate business ROI, cutting costs and automating mission-critical workflows.
+                        Senior Full-Stack Software Engineer &amp; Solutions Architect with a strong industrial technical foundation. I specialize in building high-impact, scalable web applications with React 19, Next.js, and strict TypeScript on the frontend, backed by enterprise services in Java 21 (Spring Boot 3, Spring Security, Spring Data JPA/Hibernate) and high-throughput engines in Python/C++, integrated with robust relational databases (PostgreSQL, MySQL, SQL Server). Proven track record leading cross-functional teams and designing high-visibility SEO, company insights, and traceability systems. My key differentiator is transforming operational maturity and architectural rigor into end-to-end software solutions with immediate business ROI.
                     </p>
                 </section>
+
+                <!-- Architecture Domain Focus Filter (Interactive, degrades to full CV on print) -->
+                <div class="focus-filter-bar" role="group" aria-label="Filtrar proyectos y stack por dominio / Filter projects and stack by domain">
+                    <span class="focus-filter-label">
+                        <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+                        <span class="lang-es">Enfoque de lectura</span>
+                        <span class="lang-en">Reading Focus</span>
+                    </span>
+                    <div class="focus-pills">
+                        <button type="button" class="focus-pill active" data-filter="all" aria-pressed="true" onclick="setFocusFilter('all')">
+                            <span class="lang-es">Todo</span>
+                            <span class="lang-en">All</span>
+                        </button>
+                        <button type="button" class="focus-pill" data-filter="frontend" aria-pressed="false" onclick="setFocusFilter('frontend')">
+                            Frontend &amp; UI
+                        </button>
+                        <button type="button" class="focus-pill" data-filter="backend" aria-pressed="false" onclick="setFocusFilter('backend')">
+                            Backend &amp; Java/SQL
+                        </button>
+                        <button type="button" class="focus-pill" data-filter="systems" aria-pressed="false" onclick="setFocusFilter('systems')">
+                            <span class="lang-es">Sistemas, IA &amp; Ops</span>
+                            <span class="lang-en">Systems, AI &amp; Ops</span>
+                        </button>
+                    </div>
+                </div>
 
                 <!-- Proyectos Personales & Soluciones de Ingeniería -->
                 <section class="section" id="proyectos">
                     <h2 class="section-title">
-                        <i class="fa-solid fa-diagram-project"></i> 
+                        <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> 
                         <span class="lang-es">Soluciones de Ingeniería &amp; Proyectos Destacados</span>
                         <span class="lang-en">Engineering Solutions &amp; Featured Projects</span>
                     </h2>
 
                     <div class="timeline">
                         
-                        <!-- Proyecto 1: SaaS Comercial -->
-                        <div class="timeline-item">
+                        <!-- Proyecto 1: SaaS Comercial & Spring Boot -->
+                        <div class="timeline-item" data-domains="frontend backend">
                             <div class="timeline-dot"></div>
                             <div class="item-header">
                                 <div>
                                     <div class="item-title">
-                                        <span class="lang-es">Plataformas SaaS de Gestión Comercial &amp; Pagos (MultiTiendas / SportManager)</span>
-                                        <span class="lang-en">Commercial SaaS Platforms &amp; Payments (MultiTiendas / SportManager)</span>
+                                        <span class="lang-es">Plataformas SaaS, Company Insights &amp; Pagos (React + TypeScript + Java Spring Boot)</span>
+                                        <span class="lang-en">Enterprise SaaS, Company Insights &amp; Payment Platforms (React + TypeScript + Java Spring Boot)</span>
                                     </div>
                                     <div class="item-role">
-                                        <span class="lang-es">Arquitectura en Producción · </span>
-                                        <span class="lang-en">Production Architecture · </span>
-                                        <a href="https://github.com/ExeDevCentral" target="_blank" style="color: inherit; text-decoration: underline;">github.com/ExeDevCentral</a>
+                                        <span class="lang-es">Arquitectura Full-Stack en Producción · </span>
+                                        <span class="lang-en">Production Full-Stack Architecture · </span>
+                                        <a href="https://github.com/ExeDevCentral" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">github.com/ExeDevCentral</a>
                                     </div>
                                 </div>
                             </div>
                             
                             <!-- ES Bullets -->
                             <ul class="item-bullets lang-es">
-                                <li>Desarrollo integral con React 19, Next.js, TypeScript y Tailwind CSS: arquitectura modular, control de acceso basado en roles (RBAC) y vistas diferenciadas Admin/Cliente.</li>
-                                <li>Integración de pasarelas de pago (Mercado Pago, PayPal, Stripe) y orquestación de correos transaccionales vía webhooks con Resend (&lt;1s de latencia).</li>
-                                <li>Base de datos relacional PostgreSQL con modelado 3NF, optimización de consultas y sincronización de estado reactivo en tiempo real con React Query.</li>
+                                <li>Arquitectura Full-Stack con <strong>React 19, TypeScript, Next.js y Tailwind CSS</strong> en el frontend (SSR/SEO marketing metadata, Core Web Vitals y sincronización de estado con TanStack React Query) acoplada a microservicios backend en <strong>Java 21 y Spring Boot 3</strong>.</li>
+                                <li>Diseño de APIs RESTful con <strong>Spring Web, Spring Security (JWT/RBAC), Spring Data JPA (Hibernate)</strong>, validación declarativa y manejo financiero exacto con <code>BigDecimal</code>, integrando pasarelas de pago (Stripe, PayPal, Mercado Pago) y webhooks (&lt;1s de latencia).</li>
+                                <li>Persistencia relacional en <strong>PostgreSQL</strong> con migraciones versionadas en <strong>Flyway</strong>, modelado 3NF, índices compuestos B-Tree/GIN y paginación cursor/offset libre de problemas N+1.</li>
                             </ul>
 
                             <!-- EN Bullets -->
                             <ul class="item-bullets lang-en">
-                                <li>Full architecture built with React 19, Next.js, TypeScript, and Tailwind CSS: modular design, Role-Based Access Control (RBAC), and differentiated Admin/Client workspaces.</li>
-                                <li>Payment gateway integrations (Mercado Pago, PayPal, Stripe) with webhook handling and transactional email delivery via Resend (&lt;1s latency).</li>
-                                <li>Relational PostgreSQL architecture with 3NF modeling, query optimization, and real-time state synchronization via React Query.</li>
+                                <li>End-to-end Full-Stack architecture featuring <strong>React 19, strict TypeScript, Next.js, and Tailwind CSS</strong> on the frontend (SEO metadata orchestration, Core Web Vitals optimization, and TanStack React Query state management) paired with <strong>Java 21 and Spring Boot 3</strong> backend services.</li>
+                                <li>Engineered resilient RESTful APIs using <strong>Spring Web, Spring Security (stateless JWT &amp; granular RBAC), Spring Data JPA (Hibernate)</strong>, Jakarta Bean Validation, and exact monetary arithmetic (<code>BigDecimal</code>), integrating Stripe/PayPal/Mercado Pago webhooks (&lt;1s latency).</li>
+                                <li>Relational <strong>PostgreSQL</strong> persistence managed via <strong>Flyway</strong> schema migrations, 3NF modeling, B-Tree/GIN composite indexing, and N+1-free query optimization via entity graphs and DTO projections.</li>
                             </ul>
                         </div>
 
                         <!-- Proyecto 2: OwlEyeEngine & AI -->
-                        <div class="timeline-item">
+                        <div class="timeline-item" data-domains="backend systems">
                             <div class="timeline-dot"></div>
                             <div class="item-header">
                                 <div>
                                     <div class="item-title">
-                                        <span class="lang-es">OwlEyeEngine — Motor de Automatización en C++/Python &amp; Pipelines de IA</span>
-                                        <span class="lang-en">OwlEyeEngine — C++/Python Automation Engine &amp; AI Pipelines</span>
+                                        <span class="lang-es">OwlEyeEngine — Motor de Procesamiento Distribuido (Java Spring Boot / C++ / Python)</span>
+                                        <span class="lang-en">OwlEyeEngine — Distributed Data &amp; SEO Insights Engine (Java Spring Boot / C++ / Python)</span>
                                     </div>
                                     <div class="item-role">
                                         <span class="lang-es">Motor de Alto Rendimiento · </span>
                                         <span class="lang-en">High-Throughput Engine · </span>
-                                        <a href="https://github.com/ExeDevCentral" target="_blank" style="color: inherit; text-decoration: underline;">github.com/ExeDevCentral</a>
+                                        <a href="https://github.com/ExeDevCentral" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">github.com/ExeDevCentral</a>
                                     </div>
                                 </div>
                             </div>
 
                             <!-- ES Bullets -->
                             <ul class="item-bullets lang-es">
-                                <li>Motor de procesamiento de datos en C++ y Python diseñado para maximizar la velocidad de ejecución y minimizar la huella de memoria en procesos batch.</li>
-                                <li>Pipeline de automatización que integra modelos de IA para clasificar y procesar lotes de datos que antes demandaban ~5 horas de trabajo manual, reduciéndolos a ejecución desatendida en minutos.</li>
-                                <li>Arquitectura orientada a tareas programadas con manejo estricto de excepciones y telemetría estructurada para monitoreo en producción.</li>
+                                <li>Orquestador backend en <strong>Java 21 (Spring Boot 3, Virtual Threads)</strong> y workers nativos en <strong>C++/Python</strong> diseñados para maximizar el throughput y minimizar la huella de memoria en agregación de datos y telemetría SEO.</li>
+                                <li>Pipeline de automatización que integra modelos de IA y caché distribuido para clasificar y procesar lotes de datos que antes demandaban ~5 horas de trabajo manual, reduciéndolos a ejecución desatendida en minutos.</li>
+                                <li>Observabilidad empresarial con <strong>Spring Boot Actuator, Micrometer, ProblemDetails (RFC 7807)</strong> y tests de integración automatizados con <strong>JUnit 5 y Testcontainers</strong>.</li>
                             </ul>
 
                             <!-- EN Bullets -->
                             <ul class="item-bullets lang-en">
-                                <li>High-throughput data engine in C++ and Python built for maximum computational speed and minimal memory footprint in batch processes.</li>
-                                <li>Automation pipeline integrating AI models to classify and process data batches that previously consumed ~5 hours of manual work, slashed to unattended minutes.</li>
-                                <li>Task-scheduler architecture with robust exception boundaries and structured logging for production debugging.</li>
+                                <li>Backend orchestration service built with <strong>Java 21 (Spring Boot 3, Virtual Threads)</strong> and native <strong>C++/Python</strong> workers engineered for maximum computational throughput and minimal memory footprint in batch data and SEO insights aggregation.</li>
+                                <li>Automated data pipeline integrating AI classification models and caching layers to process large datasets that previously required ~5 hours of manual work down to unattended minutes.</li>
+                                <li>Production-grade observability and resilience using <strong>Spring Boot Actuator, Micrometer metrics, RFC 7807 ProblemDetails</strong> exception handling, and automated integration testing with <strong>JUnit 5 &amp; Testcontainers</strong>.</li>
                             </ul>
                         </div>
 
                         <!-- Proyecto 3: Polymath Zero -->
-                        <div class="timeline-item">
+                        <div class="timeline-item" data-domains="frontend systems">
                             <div class="timeline-dot"></div>
                             <div class="item-header">
                                 <div>
@@ -1317,7 +1720,7 @@
                                     <div class="item-role">
                                         <span class="lang-es">Ingeniería &amp; Verificación Axiomática · </span>
                                         <span class="lang-en">Engineering &amp; Formal Verification · </span>
-                                        <a href="https://github.com/ExeDevCentral" target="_blank" style="color: inherit; text-decoration: underline;">github.com/ExeDevCentral</a>
+                                        <a href="https://github.com/ExeDevCentral" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">github.com/ExeDevCentral</a>
                                     </div>
                                 </div>
                             </div>
@@ -1343,13 +1746,13 @@
                 <!-- Experiencia Laboral -->
                 <section class="section" id="experiencia">
                     <h2 class="section-title">
-                        <i class="fa-solid fa-briefcase"></i> 
+                        <i class="fa-solid fa-briefcase" aria-hidden="true"></i> 
                         <span class="lang-es">Experiencia Laboral</span>
                         <span class="lang-en">Work Experience</span>
                     </h2>
 
                     <div class="timeline">
-                        <div class="timeline-item">
+                        <div class="timeline-item" data-domains="frontend backend systems">
                             <div class="timeline-dot"></div>
                             <div class="item-header">
                                 <div>
@@ -1367,16 +1770,16 @@
 
                             <!-- ES Bullets -->
                             <ul class="item-bullets lang-es">
-                                <li>Liderazgo y supervisión directa de equipos operativos multidisciplinarios, coordinando turnos, metas diarias y protocolos de seguridad.</li>
-                                <li>Diseño e implementación en Excel/Google Sheets de un sistema de seguimiento de stock e inventario en tiempo real, eliminando inconsistencias de datos y reduciendo errores de cierre en un 35%.</li>
-                                <li>Diagnóstico de cuellos de botella operativos mediante análisis de datos y desarrollo de herramientas de software internas para agilizar reportes y toma de decisiones.</li>
+                                <li>Liderazgo técnico y supervisión de equipos multidisciplinarios, definiendo alcance funcional, estimaciones de esfuerzo y entrega de soluciones de software end-to-end.</li>
+                                <li>Diseño e implementación de servicios backend en <strong>Java (Spring Boot)</strong> y dashboards interactivos en <strong>React + TypeScript</strong> conectados a bases de datos SQL para seguimiento de inventario y métricas operativas en tiempo real, reduciendo errores de conciliación en un 35%.</li>
+                                <li>Diagnóstico de cuellos de botella mediante análisis de datos y desarrollo de APIs REST internas para automatizar reportes ejecutivos y toma de decisiones.</li>
                             </ul>
 
                             <!-- EN Bullets -->
                             <ul class="item-bullets lang-en">
-                                <li>Led cross-functional operational teams, coordinating shifts, daily targets, and safety protocols.</li>
-                                <li>Built a real-time stock and inventory tracking system in Excel/Google Sheets, eliminating data discrepancies and reducing end-of-day reconciliation errors by 35%.</li>
-                                <li>Diagnosed operational bottlenecks through data analysis and developed internal software tools to streamline reporting and decision-making.</li>
+                                <li>Led cross-functional teams, scoping technical work, estimating timelines, and delivering internal full-stack tools end-to-end.</li>
+                                <li>Architected and deployed internal <strong>React + TypeScript</strong> operational dashboards backed by <strong>Java (Spring Boot)</strong> REST services and relational SQL databases for real-time inventory and KPI tracking, eliminating data discrepancies and reducing reconciliation errors by 35%.</li>
+                                <li>Diagnosed operational bottlenecks through root-cause data analysis and automated executive reporting workflows.</li>
                             </ul>
                         </div>
                     </div>
@@ -1385,84 +1788,240 @@
             </main>
         </div>
 
+        <!-- Semantic Editorial Footer -->
+        <footer class="cv-footer">
+            <div class="cv-footer-meta">
+                <span>&copy; 2025 Exequiel Echevarría · ExePaginasWeb</span>
+                <span aria-hidden="true">·</span>
+                <span class="lang-es">Rosario, Argentina · Disponible para roles Remotos / Híbridos</span>
+                <span class="lang-en">Rosario, Argentina · Open to Remote / Hybrid Roles</span>
+            </div>
+            <div class="cv-footer-actions">
+                <a href="Exequiel_Echevarria_CV_ES.pdf" download aria-label="Descargar CV en Español (PDF)">PDF (ES)</a>
+                <a href="Exequiel_Echevarria_CV_EN.pdf" download aria-label="Download CV in English (PDF)">PDF (EN)</a>
+                <a href="https://cv-xi-swart.vercel.app/" aria-label="Versión web canónica">cv-xi-swart.vercel.app</a>
+            </div>
+        </footer>
+
     </div>
 
     <!-- Mobile Only Ergonomic Bottom Dock (< 768px) -->
     <nav class="mobile-quick-nav" aria-label="Navegación rápida móvil">
         <a href="#perfil">
-            <i class="fa-solid fa-user-gear"></i>
+            <i class="fa-solid fa-user-gear" aria-hidden="true"></i>
             <span class="lang-es">Perfil</span>
             <span class="lang-en">Profile</span>
         </a>
         <a href="#proyectos">
-            <i class="fa-solid fa-diagram-project"></i>
+            <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
             <span class="lang-es">Proyectos</span>
             <span class="lang-en">Projects</span>
         </a>
-        <button type="button" class="m-cta" onclick="window.print()">
-            <i class="fa-solid fa-file-pdf"></i>
+        <button type="button" class="m-cta" onclick="window.print()" aria-label="Imprimir o guardar CV como PDF">
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
             <span>PDF</span>
         </button>
         <a href="#habilidades">
-            <i class="fa-solid fa-code"></i>
+            <i class="fa-solid fa-code" aria-hidden="true"></i>
             <span>Stack</span>
         </a>
-        <a href="https://wa.me/5493416874786?text=Hola%20Exequiel,%20vi%20tu%20CV%20online" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-whatsapp"></i>
+        <a href="https://wa.me/5493416874786?text=Hola%20Exequiel,%20vi%20tu%20CV%20online" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
             <span>WhatsApp</span>
         </a>
     </nav>
 
+    <!-- Accessible Status Toast -->
+    <div id="recruiterToast" class="recruiter-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
     <!-- Interactive Script -->
     <script>
-        function toggleCompactMode() {
-            document.body.classList.toggle('compact-mode');
-            const icon = document.getElementById('compactIcon');
-            if (icon) {
-                icon.className = document.body.classList.contains('compact-mode')
-                    ? 'fa-solid fa-expand'
-                    : 'fa-solid fa-compress';
+        let toastTimer = null;
+
+        function showToast(messageEs, messageEn) {
+            const toast = document.getElementById('recruiterToast');
+            if (!toast) return;
+            const isEn = document.documentElement.getAttribute('lang') === 'en';
+            toast.textContent = isEn ? messageEn : messageEs;
+            toast.classList.add('visible');
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('visible');
+            }, 2400);
+        }
+
+        function copyEmail() {
+            const email = 'exemetal@hotmail.com';
+            const icon = document.getElementById('copyEmailIcon');
+
+            const onSuccess = () => {
+                if (icon) {
+                    icon.className = 'fa-solid fa-check';
+                    setTimeout(() => {
+                        icon.className = 'fa-regular fa-copy';
+                    }, 1800);
+                }
+                showToast('Email copiado: ' + email, 'Email copied: ' + email);
+            };
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(email).then(onSuccess).catch(() => {
+                    fallbackCopyText(email, onSuccess);
+                });
+            } else {
+                fallbackCopyText(email, onSuccess);
             }
         }
+
+        function fallbackCopyText(text, onSuccess) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'fixed';
+            tempInput.style.opacity = '0';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                onSuccess();
+            } catch (_) {
+                showToast('Email: ' + text, 'Email: ' + text);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function toggleCompactMode() {
+            const isCompact = document.body.classList.toggle('compact-mode');
+            const icon = document.getElementById('compactIcon');
+            const btn = document.getElementById('compactToggleBtn');
+            if (icon) {
+                icon.className = isCompact ? 'fa-solid fa-expand' : 'fa-solid fa-compress';
+            }
+            if (btn) {
+                btn.setAttribute('aria-pressed', String(isCompact));
+            }
+        }
+
         function setLanguage(lang) {
+            const normalized = lang === 'en' ? 'en' : 'es';
             const html = document.documentElement;
-            html.setAttribute('lang', lang);
+            html.setAttribute('lang', normalized);
 
             const btnEs = document.getElementById('btn-es');
             const btnEn = document.getElementById('btn-en');
+            const pdfLink = document.getElementById('pdfDownloadLink');
 
-            if (lang === 'en') {
-                btnEn.classList.add('active');
-                btnEs.classList.remove('active');
+            if (normalized === 'en') {
+                if (btnEn) {
+                    btnEn.classList.add('active');
+                    btnEn.setAttribute('aria-pressed', 'true');
+                }
+                if (btnEs) {
+                    btnEs.classList.remove('active');
+                    btnEs.setAttribute('aria-pressed', 'false');
+                }
+                if (pdfLink) {
+                    pdfLink.setAttribute('href', 'Exequiel_Echevarria_CV_EN.pdf');
+                    pdfLink.setAttribute('aria-label', 'Download CV in English (PDF)');
+                }
             } else {
-                btnEs.classList.add('active');
-                btnEn.classList.remove('active');
+                if (btnEs) {
+                    btnEs.classList.add('active');
+                    btnEs.setAttribute('aria-pressed', 'true');
+                }
+                if (btnEn) {
+                    btnEn.classList.remove('active');
+                    btnEn.setAttribute('aria-pressed', 'false');
+                }
+                if (pdfLink) {
+                    pdfLink.setAttribute('href', 'Exequiel_Echevarria_CV_ES.pdf');
+                    pdfLink.setAttribute('aria-label', 'Descargar CV en Español (PDF)');
+                }
             }
         }
 
         function toggleTheme() {
-            const body = document.documentElement;
-            const currentTheme = body.getAttribute('data-theme');
+            const root = document.documentElement;
+            const currentTheme = root.getAttribute('data-theme');
             const themeIcon = document.getElementById('themeIcon');
+            const themeBtn = document.getElementById('themeToggleBtn');
 
             if (currentTheme === 'dark') {
-                body.removeAttribute('data-theme');
-                themeIcon.className = 'fa-solid fa-moon';
+                root.removeAttribute('data-theme');
+                if (themeIcon) themeIcon.className = 'fa-solid fa-moon';
+                if (themeBtn) themeBtn.setAttribute('aria-pressed', 'false');
             } else {
-                body.setAttribute('data-theme', 'dark');
-                themeIcon.className = 'fa-solid fa-sun';
+                root.setAttribute('data-theme', 'dark');
+                if (themeIcon) themeIcon.className = 'fa-solid fa-sun';
+                if (themeBtn) themeBtn.setAttribute('aria-pressed', 'true');
             }
         }
 
         function setAccent(color) {
-            const body = document.documentElement;
-            body.setAttribute('data-accent', color);
-            
+            const root = document.documentElement;
+            root.setAttribute('data-accent', color);
+
             document.querySelectorAll('.accent-dot').forEach(dot => {
                 dot.classList.remove('active');
+                dot.setAttribute('aria-pressed', 'false');
             });
-            document.querySelector(`.accent-${color}`).classList.add('active');
+            const activeDot = document.querySelector(`.accent-${color}`);
+            if (activeDot) {
+                activeDot.classList.add('active');
+                activeDot.setAttribute('aria-pressed', 'true');
+            }
         }
+
+        function setFocusFilter(domain) {
+            const container = document.getElementById('cvContainer');
+            if (!container) return;
+
+            const current = container.getAttribute('data-focus-filter') || 'all';
+            const next = (domain !== 'all' && current === domain) ? 'all' : domain;
+
+            if (next === 'all') {
+                container.removeAttribute('data-focus-filter');
+            } else {
+                container.setAttribute('data-focus-filter', next);
+            }
+
+            document.querySelectorAll('.focus-pill').forEach(pill => {
+                const isActive = pill.getAttribute('data-filter') === next;
+                pill.classList.toggle('active', isActive);
+                pill.setAttribute('aria-pressed', String(isActive));
+            });
+
+            document.querySelectorAll('.timeline-item[data-domains], .skill-group[data-domains]').forEach(el => {
+                const domains = (el.getAttribute('data-domains') || '').split(/\s+/);
+                const matches = next === 'all' || domains.includes(next);
+                el.classList.toggle('is-dimmed', !matches);
+                el.classList.toggle('is-matched', next !== 'all' && matches);
+            });
+        }
+
+        document.addEventListener('keydown', (event) => {
+            if (event.metaKey || event.ctrlKey || event.altKey) return;
+            const tag = (event.target && event.target.tagName) ? event.target.tagName.toLowerCase() : '';
+            if (tag === 'input' || tag === 'textarea' || tag === 'select' || (event.target && event.target.isContentEditable)) {
+                return;
+            }
+
+            const key = event.key.toLowerCase();
+            if (key === 'c') {
+                copyEmail();
+            } else if (key === 'l') {
+                const nextLang = document.documentElement.getAttribute('lang') === 'en' ? 'es' : 'en';
+                setLanguage(nextLang);
+                showToast('Idioma: Español', 'Language: English');
+            } else if (key === 'd') {
+                toggleTheme();
+            } else if (key === 'p') {
+                event.preventDefault();
+                window.print();
+            } else if (key === 'escape') {
+                setFocusFilter('all');
+            }
+        });
     </script>
 </body>
 </html>
