@@ -38,10 +38,10 @@ const fs = require('fs');
     console.log('Loading CV page from:', filePath);
     await page.goto(filePath, { waitUntil: 'networkidle0' });
 
-    // 1. Generate Spanish PDF (Default)
-    await page.evaluate(() => setLanguage('es'));
+    // 1. Generate English PDF (Default)
+    await page.evaluate(() => setLanguage('en'));
     await page.pdf({
-      path: path.join(__dirname, 'Exequiel_Echevarria_CV_ES.pdf'),
+      path: path.join(__dirname, 'Exequiel_Echevarria_CV_EN.pdf'),
       format: 'A4',
       printBackground: true,
       margin: { top: '0px', right: '0px', bottom: '0px', left: '0px' }
@@ -53,17 +53,17 @@ const fs = require('fs');
       printBackground: true,
       margin: { top: '0px', right: '0px', bottom: '0px', left: '0px' }
     });
-    console.log('✔ Exequiel_Echevarria_CV_ES.pdf generated!');
+    console.log('✔ Exequiel_Echevarria_CV_EN.pdf generated!');
 
-    // 2. Generate English PDF
-    await page.evaluate(() => setLanguage('en'));
+    // 2. Generate Spanish PDF
+    await page.evaluate(() => setLanguage('es'));
     await page.pdf({
-      path: path.join(__dirname, 'Exequiel_Echevarria_CV_EN.pdf'),
+      path: path.join(__dirname, 'Exequiel_Echevarria_CV_ES.pdf'),
       format: 'A4',
       printBackground: true,
       margin: { top: '0px', right: '0px', bottom: '0px', left: '0px' }
     });
-    console.log('✔ Exequiel_Echevarria_CV_EN.pdf generated!');
+    console.log('✔ Exequiel_Echevarria_CV_ES.pdf generated!');
 
     await browser.close();
     console.log('All PDF versions generated successfully!');
